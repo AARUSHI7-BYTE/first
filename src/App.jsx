@@ -1,4 +1,5 @@
 import { useState, useEffect } from "react";
+import UserData from "./Userdata";
 
 function Counter() {
   const [count, setCount] = useState(0);
@@ -15,8 +16,13 @@ function Counter() {
       <button onClick={() => setCount(count + 1)}>
         Increase
       </button>
+      <div>
+        <UserData></UserData>
+      </div>
     </div>
   );
+
 }
 
 export default Counter;
+
